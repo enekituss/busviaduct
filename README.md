@@ -25,6 +25,10 @@ Abre `index.html` en un navegador moderno. Se necesita conexión a internet para
 3. Elige la rama `main` y la carpeta `/(root)`.
 4. Guarda los cambios y espera a que GitHub publique la web.
 
+## Catálogo oficial
+
+El [Punto de Acceso Nacional (NAP)](https://nap.transportes.gob.es/ConjuntoDato/List) publica el catálogo de datos de transporte de España. Algunos conjuntos requieren iniciar sesión para descargar el ZIP aunque su licencia indique uso gratuito. BUSVIADUCT no almacena credenciales: descarga los archivos desde el NAP y cárgalos desde la sección «Catálogo GTFS».
+
 ## Tecnologías
 
 - HTML, CSS y JavaScript sin framework.
